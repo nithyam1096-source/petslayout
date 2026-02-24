@@ -1,0 +1,44 @@
+
+body{
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-card{
+    background:#ffffff;
+    padding:50px 40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    max-width:400px;
+    width:100%;
+}
+
+.success-icon{
+    font-size:60px;
+    color:#28a745;
+    margin-bottom:20px;
+}
+
+.btn-home{
+    background:#1E4BFF;
+    color:#fff;
+    padding:10px 30px;
+    border-radius:8px;
+    border:none;
+    transition:0.3s;
+}
+ .create-btn {
+            background-color: #1a56db;
+            color: #fff;
+            padding: 10px 25px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+.btn-home:hover{
+    background:#163ed6;
+}

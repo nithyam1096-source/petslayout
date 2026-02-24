@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PetPalozza</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="add to cart.css">
+
+</head>
+
+<body>
+
+<!-- ===== Top Contact Bar ===== -->
+<div class="top-bar py-2 px-4 d-flex text-start">
+    <div>
+        <i class="bi bi-telephone"></i> +91-1234567890
+    </div>
+    <div>
+        <i class="bi bi-envelope"></i> Support@petpalooza.com
+    </div>
+</div>
+
+<!-- ===== Main Navbar ===== -->
+<nav class="navbar navbar-expand-lg main-navbar px-4">
+    <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand text-white fw-bold" href="#">
+            🐾 PetPalozza
+        </a>
+
+        <!-- Search Bar -->
+        <div class="search-box mx-4 d-none d-lg-block">
+            <input type="text" class="form-control" placeholder="Search for products">
+        </div>
+
+        <!-- Right Links -->
+        <div class="ms-auto d-flex align-items-center nav-links">
+
+            <a href="home.html" class="nav-item">Home</a>
+            <a href="about.html" class="nav-item ">About</a>
+            <a href="contact.html" class="nav-item">Contact</a>
+
+            <a href="login.html" class="nav-item">
+                <i class="bi bi-person"></i> Log In
+            </a>
+
+            <a href="cart.html" class="nav-item position-relative">
+                <i class="bi bi-cart"></i> cart
+                <span class="cart-badge">1</span>
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+<!-- ===== Category Menu ===== -->
+<div class="category-bar text-center">
+    <div class="container d-flex justify-content-center gap-4 flex-wrap">
+        <a href="dog.html">Dog <i class="bi bi-chevron-down"></i></a>
+        <a href="cat.html">Cat <i class="bi bi-chevron-down"></i></a>
+        <a href="smallanimals.html">Small pets <i class="bi bi-chevron-down"></i></a>
+        <a href="pet.html">Pet Service <i class="bi bi-chevron-down"></i></a>
+        <a href="#">Shop by Brand <i class="bi bi-chevron-down"></i></a>
+        <a href="#">Shop by Breed <i class="bi bi-chevron-down"></i></a>
+        <a href="consult.html">Consult a Vet</a>
+    </div>
+</div>
+<div class="container mt-4">
+
+<!-- Breadcrumb -->
+<nav>
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="#">Home</a></li>
+    <li class="breadcrumb-item"><a href="#">Dog</a></li>
+    <li class="breadcrumb-item active">Turkey, Chickpea & Sweet Potato</li>
+  </ol>
+</nav>
+
+<div class="row">
+
+    <!-- LEFT SIDE IMAGES -->
+    <div class="col-md-6 P-5">
+
+        <img src="images/DogFood_Small_92921_TurkeyQuinoa_ProductImages-01-1200x1200.png" class="main-img mb-3" id="mainImage">
+
+        <div class="row g-2">
+            <div class="col-3">
+                <img src="images/DogFood_Small_92921_TurkeyQuinoa_ProductImages-01-1200x1200.png" class="thumb-img"
+                onclick="changeImage(this)">
+            </div>
+            <div class="col-3">
+                <img src="images/DogFood_Small_92921_TurkeySweetPotato_Back_1500px-1200x1200.png" class="thumb-img"
+                onclick="changeImage(this)">
+            </div>
+            <div class="col-3">
+                <img src="images/DogFood_Small_92921_TurkeySweetPotato_Callouts_1500px-1200x1200.png" class="thumb-img"
+                onclick="changeImage(this)">
+            </div>
+            <div class="col-3">
+                <img src="images/DogFood_Small_92921_TurkeySweetPotato_KibbleSize_1500px-1200x1200.png" class="thumb-img"
+                onclick="changeImage(this)">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE DETAILS -->
+    <div class="col-md-6">
+
+        <h3 class="fw-bold">
+            Turkey, Chickpea & Sweet Potato | Small Breed 2Kg
+        </h3>
+
+        <p><strong>Coupon code:</strong> 92921</p>
+        <p><strong>Brand:</strong> Zoe</p>
+
+        <p style="font-size:14px;">
+        Quality sources of protein, including turkey and eggs, are at the foundation of this recipe.
+        It’s what they are paired with, that makes Zoe different.
+        </p>
+
+        <p style="font-size:14px;">
+        • MADE IN CANADA <br>
+        • HEALTHY GRAINS: Quinoa, oats & barley
+        </p>
+
+        <p>
+        Importer Address: 792, Dwarkapuri, Indore (M.P.) <br>
+        Per gram price- 0.849₹
+        </p>
+
+        <p class="price">
+            MRP: ₹ 1,899.00 <span class="text-muted">Inclusive of all taxes</span>
+        </p>
+
+        <!-- Size -->
+        <p><strong>Available Size:</strong></p>
+        <span class="size-btn active">1kg</span>
+        <span class="size-btn">2kg</span>
+
+        <!-- Quantity -->
+        <div class="mt-3">
+            <strong>Quantity:</strong>
+            <button class="btn btn-outline-secondary btn-sm" onclick="decrease()">-</button>
+            <input type="text" value="1" id="qty" class="qty-box">
+            <button class="btn btn-outline-secondary btn-sm" onclick="increase()">+</button>
+        </div>
+
+        <!-- Buttons -->
+        <div class="mt-4 d-flex gap-3">
+            <a href="cart.html" class="cart-link">
+        Add to Cart
+    </a>
+             <a href="proceed to pay.html" class="buy-link">
+        Buy Now
+    </a>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+<section class="product-section ">
+  <div class="container-fluid">
+    <div class="row g-0">
+
+      <!-- LEFT CONTENT -->
+      <div class="col-lg-8 col-md-12 left-content p-5">
+        <h2 class="fw-bold mb-4">Product Description</h2>
+
+        <h5 class="fw-bold">Fresh Dog Food</h5>
+        <h6 class="fw-bold">Small Breed Dog Food, Turkey, Chickpea & Sweet Potato</h6>
+        <p>
+          Quality, Canadian sources of protein, including fresh turkey, turkey meal and eggs,
+          are at the foundation of our recipe.
+        </p>
+
+        <h6 class="fw-bold mt-4">Flaxseed, chia seed, salmon oil for healthy skin & coat</h6>
+        <p>
+          This powerful combination ensures a diet rich in omega-3 fatty acids to help your dog
+          maintain a healthy skin & coat.
+        </p>
+
+        <h6 class="fw-bold mt-4">Prebiotics & probiotics for a healthy digestive system</h6>
+        <p>
+          Prebiotics & probiotics, along with ingredients rich in dietary fiber such as sweet
+          potatoes, beans, oats and barley, help support a healthy digestive system.
+        </p>
+
+        <h6 class="fw-bold mt-4">Rich in antioxidants to support a healthy immune system</h6>
+        <p>
+          Berries and carrots, loaded with antioxidants and phytonutrients, along with vitamins
+          and minerals help support a healthy immune system.
+          Berries and carrots, loaded with antioxidants and phytonutrients, along with vitamins
+          and minerals help support a healthy immune system.
+
+        </p>Berries and carrots, loaded with antioxidants and phytonutrients, along with vitamins
+          and minerals help support a healthy immune system.
+      </div>
+
+      <!-- CENTER IMAGE -->
+      <div class="col-lg-4 center-section d-flex align-items-center justify-content-center">
+    <img src="images/Screenshot 2026-02-23 205032.png"
+         class="img-fluid "
+         alt="Dog Image">
+</div>
+  </div>
+</section>
+<div class="container my-5">
+  <div class="review-box p-5">
+
+    <div class="row">
+
+      <!-- LEFT SIDE -->
+      <div class="col-lg-6 mb-4">
+        <h4 class="fw-bold mb-4">Customer Reviews</h4>
+
+        <div class="text-center mb-4">
+          <div class="stars mb-2">
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <p class="mb-0">0 reviews</p>
+        </div>
+
+        <!-- Rating Breakdown -->
+        <div class="rating-row">
+          <span class="star-yellow">
+            ★★★★★
+          </span>
+          <div class="progress">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="rating-row">
+          <span class="star-yellow">
+            ★★★★☆
+          </span>
+          <div class="progress">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="rating-row">
+          <span class="star-yellow">
+            ★★★☆☆
+          </span>
+          <div class="progress">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="rating-row">
+          <span class="star-yellow">
+            ★★☆☆☆
+          </span>
+          <div class="progress">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="rating-row">
+          <span class="star-yellow">
+            ★☆☆☆☆
+          </span>
+          <div class="progress">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="col-lg-6">
+
+        <h6 class="fw-bold">
+          Be the first to review “Turkey, Chickpea & Sweet Potato | Small Breed 2Kg”
+        </h6>
+
+        <p class="text-muted small">
+          Your email address will not be published. Required fields are marked *
+        </p>
+
+        <form>
+
+          <label class="form-label">Your Rating *</label>
+          <div class="mb-3 rating-stars">
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Your Review *</label>
+            <textarea class="form-control" rows="4"></textarea>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Your Name *</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Your Email *</label>
+            <input type="email" class="form-control">
+          </div>
+
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox">
+            <label class="form-check-label small">
+              Save my name, email, and website in this browser for the next time I comment.
+            </label>
+          </div>
+
+          <button type="submit" class="btn submit-btn">
+            Submit
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+<footer class="footer-section text-white py-5">
+    <div class="container">
+
+        <!-- Logo -->
+        <div class="mb-4">
+            <h5 class="fw-bold">
+                🐾 PetPalozza
+            </h5>
+        </div>
+
+        <div class="row">
+
+            <!-- Column 1 -->
+            <div class="col-md-2 mb-4">
+                <h5 class="fw-bold">PetPalozza</h5>
+                <ul class="list-unstyled footer-links">
+                    <li>About Us</li>
+                    <li>Contact Us</li>
+                    <li>Shop</li>
+                    <li>Blog</li>
+                    <li>FAQ</li>
+                </ul>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="col-md-2 mb-4">
+                <h5 class="fw-bold">Categories</h5>
+                <ul class="list-unstyled footer-links">
+                    <li>Dog</li>
+                    <li>Cat</li>
+                    <li>Fish</li>
+                    <li>Rats</li>
+                    <li>Rabbits</li>
+                    <li>Hamsters</li>
+                    <li>Guinea pigs</li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="col-md-3 mb-4">
+                <h5 class="fw-bold">Support</h5>
+                <ul class="list-unstyled footer-links">
+                    <li>Privacy policy</li>
+                    <li>Refund & returns policy</li>
+                    <li>Shipping policy</li>
+                    <li>Terms & conditions</li>
+                </ul>
+            </div>
+
+            <!-- Column 4 -->
+            <div class="col-md-3 mb-4">
+                <h5 class="fw-bold">Follow</h5>
+                <div class="social-icons mb-3">
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-youtube"></i>
+                    <i class="bi bi-whatsapp"></i>
+                </div>
+
+                <h5 class="fw-bold mt-3">Get in Touch</h5>
+                <p class="mb-1">Call: +91-1234567890</p>
+                <p>Email: support@petpalooza.com</p>
+            </div>
+
+            <!-- Column 5 -->
+            <div class="col-md-2 mb-4">
+                <h5 class="fw-bold">For Subscribe,</h5>
+                <input type="email" class="form-control mb-3" placeholder="Email">
+                <button class="btn subscribe-btn w-100">Subscribe Now</button>
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+
+<script>
+
+function changeImage(element){
+    document.getElementById("mainImage").src = element.src;
+}
+
+function increase(){
+    let qty = document.getElementById("qty");
+    qty.value = parseInt(qty.value) + 1;
+}
+
+function decrease(){
+    let qty = document.getElementById("qty");
+    if(qty.value > 1){
+        qty.value = parseInt(qty.value) - 1;
+    }
+}
+
+</script>
+
+</body>
+</html>

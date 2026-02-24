@@ -1,0 +1,36 @@
+.form-control {
+            border-radius: 10px;
+            height: 45px;
+        }
+
+        .register-btn {
+            background-color: #1a56db;
+            color: #fff;
+            padding: 10px 30px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        .register-btn:hover {
+            background-color: #1748b5;
+            color: #fff;
+        }
+
+        .divider {
+            border-left: 1px solid #999;
+            height: 320px;
+            margin: 0 auto;
+        }
+
+        .or-text {
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        label span {
+            color: red;
+        }
+
+        .login-link {
+            margin-top: 15px;
+        }

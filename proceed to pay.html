@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetPalozza - About</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="proccced.css">
+</head>
+
+<body>
+
+    <!-- ===== Top Contact Bar ===== -->
+    <div class="top-bar py-2 px-4 d-flex text-start">
+        <div>
+            <i class="bi bi-telephone"></i> +91-1234567890
+        </div>
+        <div>
+            <i class="bi bi-envelope"></i> Support@petpalooza.com
+        </div>
+    </div>
+
+    <!-- ===== Main Navbar ===== -->
+    <nav class="navbar navbar-expand-lg main-navbar px-4">
+        <div class="container-fluid">
+
+            <!-- Logo -->
+            <a class="navbar-brand text-white fw-bold" href="#">
+                🐾 PetPalozza
+            </a>
+
+            <!-- Search Bar -->
+            <div class="search-box mx-4 d-none d-lg-block">
+                <input type="text" class="form-control" placeholder="Search for products">
+            </div>
+
+            <!-- Right Links -->
+            <div class="ms-auto d-flex align-items-center nav-links">
+
+                <a href="home.html" class="nav-item">Home</a>
+                <a href="about.html" class="nav-item active">About</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+
+                <a href="login.html" class="nav-item">
+                    <i class="bi bi-person"></i> Log In
+                </a>
+
+                <a href="cart.html" class="nav-item position-relative">
+                    <i class="bi bi-cart"></i> cart
+                    <span class="cart-badge">1</span>
+                </a>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Category Menu ===== -->
+    <div class="category-bar text-center">
+        <div class="container d-flex justify-content-center gap-4 flex-wrap">
+            <a href="dog.html">Dog <i class="bi bi-chevron-down"></i></a>
+            <a href="cat.html">Cat <i class="bi bi-chevron-down"></i></a>
+            <a href="smallanimals.html">Small pets <i class="bi bi-chevron-down"></i></a>
+            <a href="pet.html">Pet Service <i class="bi bi-chevron-down"></i></a>
+            <a href="#">Shop by Brand <i class="bi bi-chevron-down"></i></a>
+            <a href="#">Shop by Breed <i class="bi bi-chevron-down"></i></a>
+            <a href="consult.html">Consult a Vet</a>
+        </div>
+    </div>
+
+    <div class="container my-5">
+
+        <h2 class="text-center mb-4">Checkout</h2>
+
+        <div class="row">
+
+            <!-- LEFT SIDE -->
+            <div class="col-lg-7">
+
+                <!-- Contact -->
+                <div class="mb-4">
+                    <h5 class="section-title">Contact</h5>
+                    <input type="email" class="form-control mb-3" placeholder="Email (for order updates)">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox">
+                        <label class="form-check-label checkbox-label">
+                            Send me order updates, news and offers on Email and WhatsApp
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Delivery -->
+                <div>
+                    <h5 class="section-title">Delivery</h5>
+
+                    <input type="text" class="form-control mb-3" placeholder="Country/Region">
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <input type="text" class="form-control mb-3" placeholder="First name">
+                        </div>
+                        <div class="col-md-6">
+                            <input type="text" class="form-control mb-3" placeholder="Last name">
+                        </div>
+                    </div>
+
+                    <input type="text" class="form-control mb-3" placeholder="Address">
+                    <input type="text" class="form-control mb-3" placeholder="Apartment, suite (Optional)">
+
+                    <div class="row">
+                        <div class="col-md-4">
+                            <input type="text" class="form-control mb-3" placeholder="City">
+                        </div>
+                        <div class="col-md-4">
+                            <input type="text" class="form-control mb-3" placeholder="State">
+                        </div>
+                        <div class="col-md-4">
+                            <input type="text" class="form-control mb-3" placeholder="Pincode">
+                        </div>
+                        <input type="text" class="form-control mb-3" placeholder="Phone">
+
+
+
+
+                        <!-- Save Info Checkbox -->
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox">
+                            <label class="form-check-label">
+                                Save this information for next time
+                            </label>
+                        </div>
+
+                        <!-- Payment Method -->
+                        <h5 class="section-title">Choose your payment method</h5>
+
+                        <!-- Option 1 -->
+                        <label class="payment-option">
+                            <div class="payment-left">
+                                <input type="radio" name="payment" checked>
+                                <span>Secure transaction(UPI, Cards, Wallets, Net banking</span>
+                            </div>
+
+                            <div class="payment-icons">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Google_Pay_Logo.svg">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg">
+                            </div>
+                        </label>
+
+                        <!-- Option 2 -->
+                        <label class="payment-option">
+                            <div class="payment-left">
+                                <input type="radio" name="payment">
+                                <span>Cash on Delivery</span>
+                            </div>
+                        </label>
+
+                        <!-- Order Button -->
+
+                        <a href="order.html" class="back-btn text-decoration-none d-inline-block text-center ">
+                            Order now
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="col-lg-5">
+
+                <div class="summary-box">
+
+                    <h5>Order summary</h5>
+
+                    <div class="d-flex mb-3">
+                        <img src="https://via.placeholder.com/80" class="product-img me-3">
+                        <div>
+                            <strong>Turkey, Chickpea & Sweet Potato Small Breed 2Kg</strong>
+                            <p class="mb-1">MRP: ₹ 1,899</p>
+                            <p class="mb-1">Quantity 1</p>
+                            <p>Size: 1kg</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-2 mb-3">
+                        <input type="text" class="form-control discount-input" placeholder="Discount code or gift card">
+                        <a href="coupon.html" class="back-btn text-decoration-none d-inline-block">
+                            Apply
+                        </a>
+                    </div>
+
+                    <div class="d-flex justify-content-between">
+                        <span>Sub total</span>
+                        <span>₹ 1,899</span>
+                    </div>
+
+                    <div class="summary-line"></div>
+
+                    <div class="d-flex justify-content-between">
+                        <span>Shipping</span>
+                        <span>Flat rate : ₹99.00</span>
+                    </div>
+
+                    <p class="small-text">
+                        Shipping to Madhya Pradesh.
+                    </p>
+
+                    <div class="summary-line"></div>
+
+                    <div class="d-flex justify-content-between fw-bold">
+                        <span>Total</span>
+                        <span>₹ 1,998</span>
+                    </div>
+
+                    <p class="small-text">
+                        (includes ₹251.62 CGST, ₹251.62 CGST)
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <footer class="footer-section text-white py-5">
+        <div class="container">
+
+            <!-- Logo -->
+            <div class="mb-4">
+                <h5 class="fw-bold">
+                    🐾 PetPalozza
+                </h5>
+            </div>
+
+            <div class="row">
+
+                <!-- Column 1 -->
+                <div class="col-md-2 mb-4">
+                    <h5 class="fw-bold">PetPalozza</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li>About Us</li>
+                        <li>Contact Us</li>
+                        <li>Shop</li>
+                        <li>Blog</li>
+                        <li>FAQ</li>
+                    </ul>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-2 mb-4">
+                    <h5 class="fw-bold">Categories</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li>Dog</li>
+                        <li>Cat</li>
+                        <li>Fish</li>
+                        <li>Rats</li>
+                        <li>Rabbits</li>
+                        <li>Hamsters</li>
+                        <li>Guinea pigs</li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">Support</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li>Privacy policy</li>
+                        <li>Refund & returns policy</li>
+                        <li>Shipping policy</li>
+                        <li>Terms & conditions</li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold">Follow</h5>
+                    <div class="social-icons mb-3">
+                        <i class="bi bi-facebook"></i>
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-youtube"></i>
+                        <i class="bi bi-whatsapp"></i>
+                    </div>
+
+                    <h5 class="fw-bold mt-3">Get in Touch</h5>
+                    <p class="mb-1">Call: +91-1234567890</p>
+                    <p>Email: support@petpalooza.com</p>
+                </div>
+
+                <!-- Column 5 -->
+                <div class="col-md-2 mb-4">
+                    <h5 class="fw-bold">For Subscribe,</h5>
+                    <input type="email" class="form-control mb-3" placeholder="Email">
+                    <button class="btn subscribe-btn w-100">Subscribe Now</button>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Example JavaScript
+        console.log("PetPalozza Website Loaded Successfully!");
+    </script>
+
+</body>
+
+</html>
